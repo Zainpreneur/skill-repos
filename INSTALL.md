@@ -12,7 +12,7 @@ Record format when done:
 
 ## Core list
 
-- [ ] [jshsakura/awesome-opencode-skills](https://github.com/jshsakura/awesome-opencode-skills) — 176 skills — installed at: _pending_
+- [x] [jshsakura/awesome-opencode-skills](https://github.com/jshsakura/awesome-opencode-skills) — 176 skills — installed at: ~/.config/opencode/skills/awesome-opencode-skills (source: jshsakura/awesome-opencode-skills)
 - [ ] [FrancoStino/opencode-skills-collection](https://github.com/FrancoStino/opencode-skills-collection) — 2449 skills — installed at: _pending_
 - [ ] [harshahosur81/ag-opencode-skills](https://github.com/harshahosur81/ag-opencode-skills) — 330 skills — installed at: _pending_
 - [ ] [wshobson/agents](https://github.com/wshobson/agents) — 185 skills — installed at: _pending_
@@ -27,7 +27,7 @@ Record format when done:
 - [ ] [zrt-ai-lab/opencode-skills](https://github.com/zrt-ai-lab/opencode-skills) — 30 skills — installed at: _pending_
 - [ ] [antongulin/opencode-skill-creator](https://github.com/antongulin/opencode-skill-creator) — 4 skills — installed at: _pending_
 - [ ] [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) — 7 skills — installed at: _pending_
-- [ ] [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) — 34 skills — installed at: _pending_
+- [x] [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) — 1 real skill (34 files incl. test fixtures) — installed at: ~/.config/opencode/skills/skill-inspector (source: NVIDIA/SkillSpector/skills/skill-inspector)
 - [ ] [kedbin/opencode-skills](https://github.com/kedbin/opencode-skills) — 1 skill — installed at: _pending_
 - [ ] [zenobi-us/opencode-skillful](https://github.com/zenobi-us/opencode-skillful) — plugin — installed at: _pending_
 - [ ] [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) — index — installed at: _pending_
@@ -71,7 +71,7 @@ Record format when done:
 - [ ] [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — 80 skills — installed at: _pending_
 - [ ] [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — 53 skills — installed at: _pending_
 - [ ] [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) — 43 skills — installed at: _pending_
-- [ ] [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) — scanner — installed at: _pending_
+- [x] [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) — scanner — installed at: ~/.config/opencode/skills/skill-inspector (same install as core list)
 - [ ] [claude-office-skills/skills](https://github.com/claude-office-skills/skills) — 137 skills — installed at: _pending_
 - [ ] [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) — 12 skills — installed at: _pending_
 - [ ] [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 29 skills — installed at: _pending_
@@ -81,4 +81,4 @@ Record format when done:
 
 ## Current local status
 
-No third-party skills are installed in this environment yet. Only OpenCode's built-in `customize-opencode` skill is active.
+Installed: `jshsakura/awesome-opencode-skills` (176 skills) and `NVIDIA/SkillSpector` (only `skill-inspector`; test fixtures excluded). 177 skills loaded globally. Quit and restart OpenCode to activate them.

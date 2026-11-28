@@ -86,7 +86,7 @@ Use browser find (`Ctrl+F` / `Cmd+F`) for: `nextjs`, `frontend`, `design`, `open
 | Repository | Skills | Focus |
 |---|---:|---|
 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | 79 | Offensive security skills |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 34 | Scan skills for prompt injection/exfiltration |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 34 files / 1 real skill | Scan skills for prompt injection/exfiltration; install only `skills/skill-inspector`, not `tests/fixtures` |
 
 ### Office / docs / business
 
